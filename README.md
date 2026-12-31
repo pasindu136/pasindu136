@@ -1,16 +1,10 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Pasindu%20Sandamal&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20%26%20Desktop%20Application%20Developer&descSize=18&descAlignY=58" width="100%" alt="Pasindu Sandamal, Full Stack and Desktop Application Developer" />
-</p>
+<img src="./banner.svg" width="100%" alt="Pasindu Sandamal, Full Stack and Desktop Application Developer" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Web+%26+desktop+software;Learning+Management+Systems;Point+of+Sale+solutions;Enterprise+software&font=Fira+Code&size=20&color=3B9EC4&center=true&vCenter=true&width=520&height=40" alt="What I build" />
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/pasindu136"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/pasindu136"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://youtube.com/c/pasindu136"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://facebook.com/pasindu136"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://linkedin.com/in/pasindu136"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/pasindu136"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://youtube.com/c/pasindu136"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://facebook.com/pasindu136"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
 ## About
@@ -23,12 +17,16 @@ I design and build software that helps organisations run day to day, from web pl
 
 ## What I build
 
-| Area | What you get |
-| :--- | :--- |
-| **LMS platforms** | Course management, user roles and learner tracking |
-| **POS systems** | Sales, inventory and reporting for retail businesses |
-| **Desktop applications** | Custom tools in Java and C# |
-| **Web applications** | Full stack development, from interface to database |
+<table>
+<tr>
+<td width="50%" valign="top"><h3>🎓 LMS platforms</h3>Course management, user roles and learner tracking.</td>
+<td width="50%" valign="top"><h3>🧾 POS systems</h3>Sales, inventory and reporting for retail businesses.</td>
+</tr>
+<tr>
+<td valign="top"><h3>🖥️ Desktop applications</h3>Custom tools built in Java and C#.</td>
+<td valign="top"><h3>🌐 Web applications</h3>Full stack development, from interface to database.</td>
+</tr>
+</table>
 
 ## Tech stack
 
@@ -58,8 +56,4 @@ I design and build software that helps organisations run day to day, from web pl
 <p align="center">
   <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=pasindu136&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pasindu136&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=100&section=footer" width="100%" alt="" />
 </p>
