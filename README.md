@@ -1,64 +1,65 @@
-<h1 align="center">Hi there, I'm Pasindu Sandamal! 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Pasindu%20Sandamal&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20%26%20Desktop%20Application%20Developer&descSize=18&descAlignY=58" width="100%" alt="Pasindu Sandamal, Full Stack and Desktop Application Developer" />
+</p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Desktop+Application+Creator;LMS+%26+POS+Solutions+Specialist;HDIT+Student+@+ICST+University&font=Fira+Code&center=true&width=600&height=50&color=33C2FF&vCenter=true&size=25" alt="Typing Animation" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Web+%26+desktop+software;Learning+Management+Systems;Point+of+Sale+solutions;Enterprise+software&font=Fira+Code&size=20&color=3B9EC4&center=true&vCenter=true&width=520&height=40" alt="What I build" />
 </p>
 
-### 👨‍💻 About Me
-
-I am a passionate developer interested in **Web Development**, **Software Development**, and building **Desktop Applications**. I specialize in creating custom **LMS (Learning Management Systems)** and **POS (Point of Sale)** solutions.
-
-* 🎓 Currently pursuing **Higher Diploma in Information Technology (HDIT)** at **ICST University**.
-* 🔭 I’m currently working on custom **Enterprise Software Solutions**.
-* 🌱 I’m currently learning **Advanced Cloud Technologies & System Architecture**.
-* 💬 Ask me about **Java, C#, or PHP development**.
-
----
-
-### 🛠️ Technologies & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<p align="center">
+  <a href="https://linkedin.com/in/pasindu136"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/pasindu136"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://youtube.com/c/pasindu136"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://facebook.com/pasindu136"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
 </p>
 
----
+## About
 
-### 📊 GitHub Stats
+I design and build software that helps organisations run day to day, from web platforms to desktop applications. My focus is custom **Learning Management Systems (LMS)** and **Point of Sale (POS)** solutions.
 
-<div align="center">
-  <table border="0" cellspacing="10" cellpadding="0" align="center">
-    <tr>
-      <td width="450">
-        <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=pasindu136&show_icons=true&theme=radical&count_private=true" width="450" />
-      </td>
-      <td width="450">
-        <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pasindu136&layout=compact&theme=radical" width="450" />
-      </td>
-    </tr>
-  </table>
-</div>
+- **Working on:** custom enterprise software solutions
+- **Exploring:** advanced cloud technologies and system architecture
+- **Ask me about:** Java, C# and PHP
 
----
+## What I build
 
-### 📫 Connect with Me
-<p align="left">
-  <a href="https://linkedin.com/in/pasindu136" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://facebook.com/pasindu136" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-  <a href="https://twitter.com/pasindu136" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="https://youtube.com/c/pasindu136" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+| Area | What you get |
+| :--- | :--- |
+| **LMS platforms** | Course management, user roles and learner tracking |
+| **POS systems** | Sales, inventory and reporting for retail businesses |
+| **Desktop applications** | Custom tools in Java and C# |
+| **Web applications** | Full stack development, from interface to database |
+
+## Tech stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Web and data**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=pasindu136&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pasindu136&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
-<br />
-
-<p align="center">⭐️ From <b>Pasindu Sandamal</b></p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=100&section=footer" width="100%" alt="" />
+</p>
